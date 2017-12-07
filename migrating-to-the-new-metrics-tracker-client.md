@@ -14,6 +14,7 @@ Should you decide to not migrate to the new client, please disable deployment tr
     ...
     cf_deployment_tracker.track()
     ```
+  * Remove `cf_deployment_tracker` from `requirements.txt`
 ### Migration steps
 To migrate to the new tracking infrastructure:
   * Remove the tracking code from your application
